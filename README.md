@@ -1,14 +1,16 @@
-<!-- <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"> -->
 
 <h1 align="center">Jordan Olguin</h1>
 
 <h3 align="center">
-Software Engineer • Builder • Creator
+Software Engineer · Product Builder · Creator
 </h3>
 
 <p align="center">
-I build thoughtful digital experiences that blend engineering,
-creativity, and human connection.
+<strong>Rocker first. Creator always.</strong>
+</p>
+
+<p align="center">
+Engineering with precision. Creating with intention.
 </p>
 
 <picture>
@@ -21,50 +23,52 @@ creativity, and human connection.
     srcset="https://raw.githubusercontent.com/jordanolguin/snk/output/github-contribution-grid-snake.svg"
   />
   <img
-    alt="github contribution grid snake animation"
+    alt="GitHub contribution grid snake animation"
     src="https://raw.githubusercontent.com/jordanolguin/snk/output/github-contribution-grid-snake.svg"
   />
 </picture>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
-<h2 align="center">About Me</h2>
+<h2 align="center">About</h2>
 
 <p align="center">
-I'm a software engineer with a background in business,
-leadership, and creative performance.
+I'm a software engineer operating at the intersection of
+engineering, product, and creative direction.
 </p>
 
 <p align="center">
-I enjoy building products that are elegant, scalable,
-and genuinely useful. Whether I'm architecting full-stack
-applications, collaborating with teams, or exploring new
-creative ideas, I'm driven by the same philosophy:
+My work spans full-stack development, backend architecture,
+and AI-assisted engineering, with an emphasis on ownership
+from concept through production.
 </p>
 
 <p align="center">
-<strong>Build things that make people's lives better.</strong>
+I value considered design, sound architecture,
+and software that delivers lasting value.
 </p>
 
 <p align="center">
-Outside of engineering, you'll usually find me practicing
-yoga, making music, or pursuing the next
-challenge that pushes me to grow.
+My background in business, leadership, and music informs
+how I approach technology: with discipline, individuality,
+and an uncompromising attention to craft.
 </p>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
-<h2 align="center">Currently</h2>
+<h2 align="center">Areas of Focus</h2>
 
-<p align="left">
-🔹 Building modern full-stack applications<br>
-🔹 Exploring AWS, Go, and scalable architectures<br>
-🔹 Creating immersive web experiences with React, Three.js, and GSAP
+<p align="center">
+Full-Stack & Backend Engineering<br>
+Software Architecture & Scalable Systems<br>
+Agentic AI & Engineering Workflows<br>
+Product Development & Technical Ownership<br>
+Interactive Digital Experiences
 </p>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
-<h2 align="center">Technology Stack</h2>
+<h2 align="center">Technical Expertise</h2>
 
 <h3 align="center">Languages</h3>
 
@@ -84,19 +88,19 @@ challenge that pushes me to grow.
 <img src="https://skillicons.dev/icons?i=nodejs,express,django,graphql,apollo" />
 </p>
 
-<h3 align="center">Data</h3>
+<h3 align="center">Data & Persistence</h3>
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,sequelize" />
 </p>
 
-<h3 align="center">Cloud & DevOps</h3>
+<h3 align="center">Infrastructure & Deployment</h3>
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=aws,docker,vercel,netlify,cloudflare" />
 </p>
 
-<h3 align="center">Tools</h3>
+<h3 align="center">Engineering Tools</h3>
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=github,vscode,git,regex" />
@@ -107,21 +111,22 @@ challenge that pushes me to grow.
 <h2 align="center">Philosophy</h2>
 
 <p align="center">
-I believe great software lives at the intersection of
+<strong>Precision. Purpose. Craft.</strong>
 </p>
 
 <p align="center">
-Craftsmanship • Curiosity • Discipline • Empathy
+Complexity is not a measure of sophistication.
+The best solutions make the complex feel effortless.
 </p>
 
 <p align="center">
-Technology should solve real problems
-and create meaningful experiences.
+Build with intention. Execute with discipline.
+Leave things better than you found them.
 </p>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
-<h2 align="center">GitHub Stats</h2>
+<h2 align="center">Engineering Activity</h2>
 
 <p align="center">
 <a href="https://github.com/jordanolguin">
@@ -138,12 +143,12 @@ and create meaningful experiences.
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
+<h2 align="center">Elsewhere</h2>
+
+<p align="center">
+<a href="https://www.linkedin.com/in/jordanolguin/">LinkedIn</a>
+</p>
+
 <h3 align="center">
-Stay curious. Build boldly.
+Never ordinary. Always intentional.
 </h3>
-
-<!-- <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"> -->
-
-<!---
-jordanolguin/jordanolguin is a ✨ special ✨ repository because its README.md appears on your GitHub profile.
---->
