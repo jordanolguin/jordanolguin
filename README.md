@@ -133,7 +133,7 @@ Leave things better than you found them.
     <img
       height="180"
       alt="Jordan's GitHub Statistics"
-      src="https://github-stats-extended.vercel.app/api?username=jordanolguin&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"
+      src="https://github-stats-extended.vercel.app/api?username=jordanolguin&show_icons=true&theme=algolia&include_all_commits=true&count_private=true&hide_rank=true"
     />
     <img
       height="180"
