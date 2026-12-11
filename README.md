@@ -129,16 +129,25 @@ Leave things better than you found them.
 <h2 align="center">GitHub Stats</h2>
 
 <p align="center">
-<a href="https://github.com/jordanolguin">
-  <img height="180em"
-       src="https://github-readme-stats-eight-theta.vercel.app/api?username=jordanolguin&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em"
-       src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=jordanolguin&layout=compact&langs_count=8&theme=algolia"/>
-</a>
+  <a href="https://github.com/jordanolguin">
+    <img
+      height="180"
+      alt="Jordan's GitHub Statistics"
+      src="https://github-stats-extended.vercel.app/api?username=jordanolguin&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"
+    />
+    <img
+      height="180"
+      alt="Jordan's Most Used Programming Languages"
+      src="https://github-stats-extended.vercel.app/api/top-langs/?username=jordanolguin&layout=compact&langs_count=8&theme=algolia"
+    />
+  </a>
 </p>
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=jordanolguin&theme=algolia" />
+  <img
+    alt="Jordan's GitHub Contribution Streak"
+    src="https://streak-stats.demolab.com/?user=jordanolguin&theme=algolia"
+  />
 </p>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
